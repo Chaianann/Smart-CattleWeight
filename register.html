@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สมัครสมาชิก - Smart CattleWeight AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Kanit', sans-serif; background-color: #f3f4f6; }
+        .input-dashed { border: 2px dashed #065f46; border-radius: 9999px; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col md:items-center md:justify-center p-0 md:p-4">
+    <div class="bg-white w-full md:max-w-4xl md:rounded-[2rem] shadow-2xl overflow-hidden flex flex-col md:flex-row min-h-screen md:min-h-[650px]">
+        
+        <!-- Left Side: Branding (Visible on Desktop) -->
+        <div class="hidden md:flex md:w-1/2 bg-[#005a32] p-12 flex-col items-center justify-center text-white">
+            <img src="https://api.iconify.design/noto:cow.svg" class="w-48 h-48 mb-6">
+            <h1 class="text-3xl font-bold mb-2 text-center">เริ่มต้นการใช้งาน</h1>
+            <p class="text-lg opacity-90 text-center">สมัครสมาชิกเพื่อบันทึกประวัติและวิเคราะห์น้ำหนักวัวได้แม่นยำขึ้น</p>
+        </div>
+
+        <!-- Right Side: Register Form -->
+        <div class="flex-1 flex flex-col">
+            <!-- Header (Mobile Only) -->
+            <div class="bg-[#005a32] h-14 w-full flex items-center justify-center text-white font-bold md:hidden shrink-0">
+                 <img src="https://api.iconify.design/mdi:cow.svg?color=white" class="w-6 h-6 mr-2">
+                 <span>Smart CattleWeight AI</span>
+            </div>
+
+            <div class="flex-1 bg-[#e5e7eb] md:bg-white p-8 md:p-12 flex flex-col items-center justify-center">
+                <h2 class="text-[#005a32] text-3xl font-bold mb-8">สมัครสมาชิก</h2>
+
+                <div class="w-full max-w-sm space-y-4">
+                    <div class="relative">
+                        <span class="absolute inset-y-0 left-4 flex items-center">
+                            <img src="https://api.iconify.design/mdi:email.svg?color=%23005a32" class="w-6 h-6">
+                        </span>
+                        <input type="email" placeholder="อีเมล" class="w-full pl-12 pr-4 py-3 input-dashed bg-white focus:outline-none text-[#005a32]">
+                    </div>
+
+                    <div class="relative">
+                        <span class="absolute inset-y-0 left-4 flex items-center">
+                            <img src="https://api.iconify.design/mdi:account.svg?color=%23005a32" class="w-6 h-6">
+                        </span>
+                        <input type="text" placeholder="ชื่อผู้ใช้" class="w-full pl-12 pr-4 py-3 input-dashed bg-white focus:outline-none text-[#005a32]">
+                    </div>
+
+                    <div class="relative">
+                        <span class="absolute inset-y-0 left-4 flex items-center">
+                            <img src="https://api.iconify.design/mdi:lock.svg?color=%23005a32" class="w-6 h-6">
+                        </span>
+                        <input type="password" placeholder="รหัสผ่าน" class="w-full pl-12 pr-4 py-3 input-dashed bg-white focus:outline-none text-[#005a32]">
+                    </div>
+
+                    <div class="relative">
+                        <span class="absolute inset-y-0 left-4 flex items-center">
+                            <img src="https://api.iconify.design/mdi:lock-check.svg?color=%23005a32" class="w-6 h-6">
+                        </span>
+                        <input type="password" placeholder="ยืนยันรหัสผ่าน" class="w-full pl-12 pr-4 py-3 input-dashed bg-white focus:outline-none text-[#005a32]">
+                    </div>
+                </div>
+
+                <div class="w-full max-w-sm mt-10 space-y-4">
+                    <button onclick="window.location.href='index.html'" class="w-full bg-[#005a32] text-white py-3 rounded-full font-bold text-lg hover:bg-emerald-900 transition-all transform hover:scale-[1.02]">
+                        ยืนยันการสมัคร
+                    </button>
+                    
+                    <button onclick="window.location.href='index.html'" class="w-full text-gray-600 font-medium hover:text-[#005a32] transition-colors">
+                        มีบัญชีอยู่แล้ว? เข้าสู่ระบบ
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

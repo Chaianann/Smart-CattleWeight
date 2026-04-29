@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สแกน - Smart CattleWeight AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Kanit', sans-serif; background-color: #000; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col text-white">
+    <!-- Camera Header -->
+    <header class="h-16 flex items-center justify-between px-6 bg-black/50 backdrop-blur-md fixed top-0 w-full z-10">
+        <button onclick="window.location.href='home.html'" class="p-2">
+            <img src="https://api.iconify.design/mdi:chevron-left.svg?color=white" class="w-8 h-8">
+        </button>
+        <h1 class="text-lg font-bold">โหมดถ่ายภาพสแกน</h1>
+        <div class="w-12"></div> <!-- Spacer -->
+    </header>
+
+    <!-- Viewfinder Area -->
+    <main class="flex-1 flex flex-col items-center justify-center p-4 relative pt-20">
+        <!-- Overlay Grid Simulation -->
+        <div class="w-full max-w-4xl aspect-[4/3] md:aspect-video border-2 border-white/30 rounded-3xl relative overflow-hidden bg-gray-900 flex items-center justify-center">
+            <!-- Dashed Frame -->
+            <div class="w-[80%] h-[70%] border-4 border-dashed border-white rounded-2xl flex items-center justify-center">
+                 <p class="text-sm md:text-xl font-bold text-center bg-black/40 px-6 py-3 rounded-full">
+                    จัดให้วัวอยู่ภายในกรอบและขนานกับกล้อง
+                 </p>
+            </div>
+            
+            <!-- Corner Accents -->
+            <div class="absolute top-8 left-8 w-12 h-12 border-t-4 border-l-4 border-white rounded-tl-xl"></div>
+            <div class="absolute top-8 right-8 w-12 h-12 border-t-4 border-r-4 border-white rounded-tr-xl"></div>
+            <div class="absolute bottom-8 left-8 w-12 h-12 border-b-4 border-l-4 border-white rounded-bl-xl"></div>
+            <div class="absolute bottom-8 right-8 w-12 h-12 border-b-4 border-r-4 border-white rounded-br-xl"></div>
+        </div>
+    </main>
+
+    <!-- Camera Controls -->
+    <footer class="h-40 md:h-48 bg-black/80 backdrop-blur-xl flex items-center justify-around px-10">
+        <button onclick="window.location.href='home.html'" class="flex flex-col items-center gap-1 opacity-70 hover:opacity-100">
+            <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center">
+                <img src="https://api.iconify.design/mdi:close.svg?color=white" class="w-6 h-6">
+            </div>
+            <span class="text-xs">ยกเลิก</span>
+        </button>
+
+        <button onclick="window.location.href='home.html'" class="group">
+            <div class="w-20 h-20 md:w-24 md:h-24 bg-white rounded-full p-1 border-4 border-gray-600 transition-transform active:scale-95">
+                <div class="w-full h-full bg-white border-2 border-black rounded-full flex items-center justify-center">
+                    <img src="https://api.iconify.design/mdi:camera.svg?color=black" class="w-10 h-10">
+                </div>
+            </div>
+        </button>
+
+        <button onclick="window.location.href='home.html'" class="flex flex-col items-center gap-1 opacity-70 hover:opacity-100">
+            <div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center">
+                <img src="https://api.iconify.design/mdi:check.svg?color=white" class="w-6 h-6">
+            </div>
+            <span class="text-xs">ยืนยัน</span>
+        </button>
+    </footer>
+</body>
+</html>
